@@ -17,8 +17,8 @@
 #include <PubSubClient.h>
 
 // ============== CONFIGURATION ==============
-const char* WIFI_SSID   = "YOUR_WIFI_SSID";
-const char* WIFI_PASS   = "YOUR_WIFI_PASSWORD";
+const char* WIFI_SSID   = "WIFI_SSID";
+const char* WIFI_PASS   = "WIFI_PASS";
 
 #define MACHINE_ID_1    "cnc-001"
 #define MACHINE_NAME_1  "CNC Machine 1"
@@ -35,14 +35,14 @@ const char* WIFI_PASS   = "YOUR_WIFI_PASSWORD";
 #define MQTT_BROKER     "broker.mqtt.cool"
 #define MQTT_PORT       1883
 
-#define TOPIC_DATA_1    "factory/machines/" MACHINE_ID_1 "/data"
-#define TOPIC_STATUS_1  "factory/machines/" MACHINE_ID_1 "/status"
-#define TOPIC_DATA_2    "factory/machines/" MACHINE_ID_2 "/data"
-#define TOPIC_STATUS_2  "factory/machines/" MACHINE_ID_2 "/status"
-#define TOPIC_DATA_3    "factory/machines/" MACHINE_ID_3 "/data"
-#define TOPIC_STATUS_3  "factory/machines/" MACHINE_ID_3 "/status"
-#define TOPIC_DATA_4    "factory/machines/" MACHINE_ID_4 "/data"
-#define TOPIC_STATUS_4  "factory/machines/" MACHINE_ID_4 "/status"
+#define TOPIC_DATA_1    "TOPIC_DATA_1" //(eg:"factory/machines/" MACHINE_ID_1 "/data")
+#define TOPIC_STATUS_1  "TOPIC_STATUS_1" //(eg:""factory/machines/" MACHINE_ID_1 "/status")
+#define TOPIC_DATA_2    "TOPIC_DATA_2" //(eg:""factory/machines/" MACHINE_ID_2 "/data")
+#define TOPIC_STATUS_2  "TOPIC_STATUS_2" //(eg:""factory/machines/" MACHINE_ID_2 "/status")
+#define TOPIC_DATA_3    "TOPIC_DATA_3" //(eg:""factory/machines/" MACHINE_ID_3 "/data")
+#define TOPIC_STATUS_3  "TOPIC_STATUS_3" //(eg:""factory/machines/" MACHINE_ID_3 "/status")
+#define TOPIC_DATA_4    "TOPIC_DATA_4" //(eg:""factory/machines/" MACHINE_ID_4 "/data")
+#define TOPIC_STATUS_4  "TOPIC_STATUS_4" //(eg:""factory/machines/" MACHINE_ID_4 "/status")
 
 #define I2C_SDA         8
 #define I2C_SCL         9
