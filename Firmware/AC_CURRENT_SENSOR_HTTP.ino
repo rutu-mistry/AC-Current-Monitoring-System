@@ -35,8 +35,8 @@ const char* OTA_URL           = "https://your-server.example.com/api/firmware/";
 
 // ============== CONFIGURATION ==============
 // WiFi credentials
-const char* WIFI_SSID         = "YOUR_WIFI_SSID";
-const char* WIFI_PASS         = "YOUR_WIFI_PASSWORD";
+const char* WIFI_SSID         = "WIFI_SSID";
+const char* WIFI_PASS         = "WIFI_PASSWORD";
 
 // Machine identification
 #define MACHINE_ID              "cnc-001"
