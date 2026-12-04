@@ -15,16 +15,16 @@
 #include <PubSubClient.h>
 
 // ============== CONFIGURATION ==============
-const char* WIFI_SSID      = "YOUR_WIFI_SSID";
-const char* WIFI_PASS      = "YOUR_WIFI_PASSWORD";
+const char* WIFI_SSID      = "WIFI_SSID";
+const char* WIFI_PASS      = "WIFI_PASS";
 
 #define MACHINE_ID           "cnc-001"
 #define MACHINE_NAME         "CNC Machine 1"
 
-#define MQTT_BROKER          "broker.mqtt.cool"
+#define MQTT_BROKER          "broker.mqtt.cool" //used public broker for testing
 #define MQTT_PORT            1883
-#define MQTT_TOPIC_DATA      "factory/machines/" MACHINE_ID "/data"
-#define MQTT_TOPIC_STATUS    "factory/machines/" MACHINE_ID "/status"
+#define MQTT_TOPIC_DATA      "MQTT_TOPIC_DATA" //(eg: "sct/machines/" MACHINE_ID "/data")
+#define MQTT_TOPIC_STATUS    "MQTT_TOPIC_STATUS" //(eg: "sct/machines/" MACHINE_ID "/status")
 
 #define I2C_SDA              8
 #define I2C_SCL              9
