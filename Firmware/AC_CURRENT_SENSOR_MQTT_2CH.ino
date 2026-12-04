@@ -16,8 +16,8 @@
 #include <PubSubClient.h>
 
 // ============== CONFIGURATION ==============
-const char* WIFI_SSID   = "YOUR_WIFI_SSID";
-const char* WIFI_PASS   = "YOUR_WIFI_PASSWORD";
+const char* WIFI_SSID   = "WIFI_SSID";
+const char* WIFI_PASS   = "WIFI_PASS";
 
 // Machine 1 — ADS @ 0x49, CH1 (confirmed working)
 #define MACHINE_ID_1    "cnc-001"
@@ -28,14 +28,14 @@ const char* WIFI_PASS   = "YOUR_WIFI_PASSWORD";
 #define MACHINE_ID_2    "cnc-002"
 #define MACHINE_NAME_2  "CNC Machine 2"
 
-#define MQTT_BROKER     "broker.mqtt.cool"
+#define MQTT_BROKER     "broker.mqtt.cool" //used public broker for testing
 #define MQTT_PORT       1883
 
 // Topics — each machine gets its own
-#define TOPIC_DATA_1    "factory/machines/" MACHINE_ID_1 "/data"
-#define TOPIC_STATUS_1  "factory/machines/" MACHINE_ID_1 "/status"
-#define TOPIC_DATA_2    "factory/machines/" MACHINE_ID_2 "/data"
-#define TOPIC_STATUS_2  "factory/machines/" MACHINE_ID_2 "/status"
+#define TOPIC_DATA_1    "TOPIC_DATA_1" //(eg:"sct/machines/" MACHINE_ID_1 "/data")
+#define TOPIC_STATUS_1  "TOPIC_STATUS_1" //(eg:"sct/machines/" MACHINE_ID_1 "/status")
+#define TOPIC_DATA_2    "TOPIC_DATA_2" //(eg:"sct/machines/" MACHINE_ID_2 "/data")
+#define TOPIC_STATUS_2  "TOPIC_STATUS_2" //(eg:"sct/machines/" MACHINE_ID_2 "/status")
 
 #define I2C_SDA         8
 #define I2C_SCL         9
