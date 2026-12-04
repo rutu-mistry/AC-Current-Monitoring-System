@@ -29,7 +29,7 @@
 #include <time.h>
 
 // ============== OTA ==============
-const char* OTA_URL           = "https://your-server.example.com/api/firmware/";
+const char* OTA_URL           = "OTA_URL";
 #define FIRMWARE_VERSION        "1.0.0"
 #define OTA_CHECK_INTERVAL      3600000UL   // Check every hour
 
@@ -43,8 +43,8 @@ const char* WIFI_PASS         = "WIFI_PASSWORD";
 #define MACHINE_NAME            "CNC Machine 1"
 
 // Server API endpoints
-const char* API_URL           = "https://your-server.example.com/api/readings";
-const char* API_STATUS_URL    = "https://your-server.example.com/api/status";
+const char* API_URL           = "API_URL";
+const char* API_STATUS_URL    = "API_STATUS_URL";
 
 // Hardware pins — ESP32-S3 PCB (confirmed from schematic)
 #define I2C_SDA                 8
