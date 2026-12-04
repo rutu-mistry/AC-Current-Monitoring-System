@@ -28,13 +28,13 @@
 #include <time.h>
 
 // ============== OTA ==============
-const char* OTA_URL        = "https://your-server.example.com/api/firmware/";
+const char* OTA_URL        = "OTA_URL";
 #define FIRMWARE_VERSION     "1.0.2"
 #define OTA_CHECK_INTERVAL   3600000UL
 
 // ============== WIFI CONFIG ==============
-const char* WIFI_SSID      = "YOUR_WIFI_SSID";
-const char* WIFI_PASS      = "YOUR_WIFI_PASSWORD";
+const char* WIFI_SSID      = "WIFI_SSID";
+const char* WIFI_PASS      = "WIFI_PASS";
 
 // ============== GSM CONFIG ==============
 #define GSM_TX_PIN           18
@@ -53,10 +53,10 @@ const char* WIFI_PASS      = "YOUR_WIFI_PASSWORD";
 #define MACHINE_ID_4    "cnc-004"
 #define MACHINE_NAME_4  "CNC Machine 4"
 
-const char* API_URL        = "https://your-server.example.com/api/readings";
-const char* API_STATUS_URL = "https://your-server.example.com/api/status";
+const char* API_URL        = "API_URL";
+const char* API_STATUS_URL = "API_STATUS_URL";
 // API host and port for GSM HTTP (without https://)
-#define API_HOST             "your-server.example.com"
+#define API_HOST             "API_HOST"
 #define API_PORT             443
 
 // ============== HARDWARE ==============
